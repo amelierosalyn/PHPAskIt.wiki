@@ -1,0 +1,52 @@
+= PHPAskIt =
+
+== About PHPAskIt ==
+
+PHPAskIt is a question and answer ("FAQ") script written in PHP and MySQL. It allows visitors to ask questions which can then be answered by the site owner.
+
+PHPAskIt 3 features:
+
+* Ability to sort questions into categories
+* Automatic question permalinks
+* Easy installation and customisation
+* Import questions from other scripts
+* Spam word and IP address blocking
+* AJAX technology for quick question answering
+* Question searching
+
+...and more!
+
+== Requirements ==
+
+* PHP 4.3 or higher (PHP 5+ also supported)
+* MySQL 4.1 or higher (MySQL 5.0+ also supported)
+
+== Demo ==
+
+A [http://amelie.nu/scripts/phpaskit/demo/ demo installation of PHPAskIt] is available - the [http://amelie.nu/scripts/phpaskit/demo/admin.php admin panel] can be accessed using the username <code>user</code> and the password <code>pass</code>.
+
+== Installation ==
+
+# Edit config.php, add your details where indicated.
+# Upload the files, then go to install.php in your browser.
+# That's it!
+
+For more information, please see the [[ReadMe]] file.
+
+== Having problems? ==
+
+Please make sure you read the [[FAQ]] - your question may have been answered already. Alternatively, try posting at [http://girlswhogeek.com/forums/ GWG] and we'll do our best to help :)
+
+== Download ==
+
+You can download PHPAskIt either here, or at its home [http://amelie.nu/downloads/pai_v3.zip here].
+
+== License ==
+
+Please note that version 3.0 was not originally released under the GPL and as such its coding does not reflect this.
+
+PHPAskIt is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
+
+PHPAskIt is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License along with this PHPAskIt.  If not, see http://www.gnu.org/licenses/
