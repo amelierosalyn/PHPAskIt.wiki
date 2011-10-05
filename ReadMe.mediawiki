@@ -1,5 +1,5 @@
 =PHPAskIt 3.0=
-
+__FORCETOC__
 
 '''PLEASE BE SURE TO READ ALL OF THIS FILE BEFORE USING PHPAskIt.'''
 
@@ -30,19 +30,19 @@ PHPAskIt: Copyright © 2005-2011 Amelie F.
 
 ==Contents of this file==
 
-* [#Introduction Introduction]
-* [#Change_log Change log]
-* [#Requirements Requirements]
-* [#Files Files]
-* [#Installation Installation]
-* [#Instructions_for_use_with_wordpress_driven_sites For wordpress users]
-* [#Upgrading_from_previous_versions_of_PHPAskIt Upgrading]
-* [#Importing_questions Importing questions]
-* [#Customisation Customisation]
-* [#Template_variables_and_styles Templates and styles]
-* [#Troubleshooting Troubleshooting]
-* [#Credits Credits]
-* [#Terms_of_use_and_disclaimer Terms of use and disclaimer]
+* [[ReadMe#wiki-Introduction|Introduction]]
+* [[ReadMe#wiki-Change_log|Change log]]
+* [[ReadMe#wiki-Requirements|Requirements]]
+* [[ReadMe#wiki-Files|Files]]
+* [[ReadMe#wiki-Installation|Installation]]
+* [[ReadMe#wiki-Instructions_for_use_with_wordpress_driven_sites|For wordpress users]]
+* [[ReadMe#wiki-Upgrading_from_previous_versions_of_PHPAskIt|Upgrading]]
+* [[ReadMe#wiki-Importing_questions|Importing questions]]
+* [[ReadMe#wiki-Customisation|Customisation]]
+* [[ReadMe#wiki-Template_variables_and_styles|Templates and styles]]
+* [[ReadMe#wiki-Troubleshooting|Troubleshooting]]
+* [[ReadMe#wiki-Credits|Credits]]
+* [[ReadMe#wiki-Terms_of_use_and_disclaimer|Terms of use and disclaimer]]
 
 
 == Introduction ==
