@@ -23,7 +23,7 @@ PHPAskIt 3 features:
 
 == Demo ==
 
-A [http://amelie.nu/scripts/phpaskit/demo/ demo installation of PHPAskIt] is available - the [http://amelie.nu/scripts/phpaskit/demo/admin.php admin panel] can be accessed using the username <code>user</code> and the password <code>pass</code>.
+A [http://amelierosalyn.com/scripts/phpaskit/demo/ demo installation of PHPAskIt] is available - the [http://amelierosalyn.com/scripts/phpaskit/demo/admin.php admin panel] can be accessed using the username <code>user</code> and the password <code>pass</code>.
 
 == Installation ==
 
@@ -39,7 +39,7 @@ Please make sure you read the [[FAQ]] - your question may have been answered alr
 
 == Download ==
 
-You can download PHPAskIt either here, or at its home [http://amelie.nu/downloads/pai_v3.zip here].
+You can download PHPAskIt either here, or at its home [http://amelierosalyn.com/downloads/pai_v3.zip here].
 
 == License ==
 
@@ -49,4 +49,4 @@ PHPAskIt is free software: you can redistribute it and/or modify it under the te
 
 PHPAskIt is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.
 
-You should have received a copy of the GNU General Public License along with this PHPAskIt.  If not, see http://www.gnu.org/licenses/
+You should have received a copy of the GNU General Public License along with this program.  If not, see http://www.gnu.org/licenses/
