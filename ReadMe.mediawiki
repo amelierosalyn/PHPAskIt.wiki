@@ -34,7 +34,7 @@ PHPAskIt: Copyright © 2005-2012 Amelie F.
 * [[ReadMe#wiki-Requirements|Requirements]]
 * [[ReadMe#wiki-Files|Files]]
 * [[ReadMe#wiki-Installation|Installation]]
-** [[ReadMe#wiki-Instructions_for_use_with_wordpress_driven_sites|For WordPress users]]
+** [[ReadMe#wiki-Instructions_for_use_with_WordPress_driven_sites|For WordPress users]]
 ** [[ReadMe#wiki-Upgrading_from_previous_versions_of_PHPAskIt|Upgrading]]
 * [[ReadMe#wiki-Importing_questions|Importing questions]]
 * [[ReadMe#wiki-Customisation|Customisation]]
@@ -154,7 +154,7 @@ If any of those files are missing, try redownloading the file.
 
 === Notes: ===
 
-If you are going to be using PHPAskIt on a WordPress-driven site, please go to [[ReadMe#wiki-Instructions_for_use_with_wordpress_driven_sites|this step]].
+If you are going to be using PHPAskIt on a WordPress-driven site, please go to [[ReadMe#wiki-Instructions_for_use_with_WordPress_driven_sites|this step]].
 If you are upgrading from a previous version of PHPAskIt (regardless of the above), please go to [[ReadMe#wiki-Upgrading_from_previous_versions_of_PHPAskIt|this step]].
 
 
