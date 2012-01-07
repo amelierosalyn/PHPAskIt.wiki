@@ -1,11 +1,10 @@
 =PHPAskIt 3.0=
-__FORCETOC__
 
 '''PLEASE BE SURE TO READ ALL OF THIS FILE BEFORE USING PHPAskIt.'''
 
 ----
 
-PHPAskIt: Copyright © 2005-2011 Amelie F.
+PHPAskIt: Copyright © 2005-2012 Amelie F.
 
 '''You may:'''
 
@@ -23,7 +22,7 @@ PHPAskIt: Copyright © 2005-2011 Amelie F.
 * Remove, modify, hide or use any other method to eliminate or render invisible the "Powered by PHPAskIt 3.0" line at the bottom of the index.php and admin.php files
 
 
-''Amelie, Not-Noticeably.net''
+''Amelie, amelierosalyn.com''
 
 ----
 
@@ -35,11 +34,11 @@ PHPAskIt: Copyright © 2005-2011 Amelie F.
 * [[ReadMe#wiki-Requirements|Requirements]]
 * [[ReadMe#wiki-Files|Files]]
 * [[ReadMe#wiki-Installation|Installation]]
-* [[ReadMe#wiki-Instructions_for_use_with_wordpress_driven_sites|For wordpress users]]
-* [[ReadMe#wiki-Upgrading_from_previous_versions_of_PHPAskIt|Upgrading]]
+** [[ReadMe#wiki-Instructions_for_use_with_wordpress_driven_sites|For WordPress users]]
+** [[ReadMe#wiki-Upgrading_from_previous_versions_of_PHPAskIt|Upgrading]]
 * [[ReadMe#wiki-Importing_questions|Importing questions]]
 * [[ReadMe#wiki-Customisation|Customisation]]
-* [[ReadMe#wiki-Template_variables_and_styles|Templates and styles]]
+** [[ReadMe#wiki-Template_variables_and_styles|Templates and styles]]
 * [[ReadMe#wiki-Troubleshooting|Troubleshooting]]
 * [[ReadMe#wiki-Credits|Credits]]
 * [[ReadMe#wiki-Terms_of_use_and_disclaimer|Terms of use and disclaimer]]
@@ -59,7 +58,7 @@ PHPAskIt is a question and answer script which incorporates categories and perma
 * Complete backend rewrite, now uses object-oriented programming
 * Improved database structure
 * Introduction of templates for easy customisation
-* Automatic !WordPress integration
+* Automatic WordPress integration
 * create.php renamed to install.php
 * New default layout
 * User-end question searching
@@ -155,8 +154,8 @@ If any of those files are missing, try redownloading the file.
 
 === Notes: ===
 
-If you are going to be using PHPAskIt on a !WordPress-driven site, please go to [#Instructions_for_use_with_wordpress_driven_sites this step].
-If you are upgrading from a previous version of PHPAskIt (regardless of the above), please go to [#Upgrading_from_previous_versions_of_PHPAskIt this step].
+If you are going to be using PHPAskIt on a WordPress-driven site, please go to [[ReadMe#wiki-Instructions_for_use_with_wordpress_driven_sites|this step]].
+If you are upgrading from a previous version of PHPAskIt (regardless of the above), please go to [[ReadMe#wiki-Upgrading_from_previous_versions_of_PHPAskIt|this step]].
 
 
 === For new installations of PHPAskIt ===
@@ -166,14 +165,14 @@ Before you upload the files to your server, take care to complete the following 
 # Create a MySQL database and user for this script. You can of course use an existing one, provided you do not already have a script (this one or another) with the same table name.
 # Open config.php in a plain text editor such as Notepad for Windows. Change the values in quotes to those matching your database details. The file is commented out to help you know what to edit. You can change the <code>$phpaskit['table']</code> variable (the table name) to anything you like - it doesn't particularly matter since you do not need to remember this to use the script. However, if you already have an installation of PHPAskIt on your site, even if it is not in the same database, you will need to change it to something you have not used before as it is also the name of the login cookie. If you do not change it, you will have problems logging in.
 # Once you have finished editing config.php, and that you have checked over the details to make sure they're correct, upload all the files and folders to your server. It does not matter where you put them, though you should remember for linking in your site. ;) You should put the import folder inside the folder where you install PHPAskIt; for example if you installed it in the folder /faq, then the import folder should be placed in the /faq folder as well.
-# When the files have finished being uploaded, go to install.php in your browser. The url to this file will be wherever you uploaded it, eg. if you uploaded it to the folder /myfolder/questions/ then the url will look something like yoursite.com/myfolder/questions/install.php. install.php will take you through the rest of the setup process. You do not have to use the header and footer files supplied in the zip file. If you want to use your own header and footer files for your question page, enter the ABSOLUTE PATH to your files where specified in install.php. An absolute path usually looks like this: /home/username/public_html/folder/file.html, where "username" is replaced with the name you use to login to your FTP and control panel (your absolute path depends on your host - it may not look anything like this example). If you do not know your absolute path, ask your host about it. If you have header and footer files in the same directory as your PHPAskIt files, you can enter a relative path. A relative path normally looks like this: filename.html - basically just the name of the file you want to use. Please be aware that these header and footer files will only be used on the questions page, not the admin panel. Do '''NOT''' fill in these sections if you want to use your !WordPress theme with PHPAskIt. Instead, fill in the absolute path to wp-blog-header.php (this file is in your !WordPress folder).
+# When the files have finished being uploaded, go to install.php in your browser. The url to this file will be wherever you uploaded it, eg. if you uploaded it to the folder /myfolder/questions/ then the url will look something like yoursite.com/myfolder/questions/install.php. install.php will take you through the rest of the setup process. You do not have to use the header and footer files supplied in the zip file. If you want to use your own header and footer files for your question page, enter the ABSOLUTE PATH to your files where specified in install.php. An absolute path usually looks like this: /home/username/public_html/folder/file.html, where "username" is replaced with the name you use to login to your FTP and control panel (your absolute path depends on your host - it may not look anything like this example). If you do not know your absolute path, ask your host about it. If you have header and footer files in the same directory as your PHPAskIt files, you can enter a relative path. A relative path normally looks like this: filename.html - basically just the name of the file you want to use. Please be aware that these header and footer files will only be used on the questions page, not the admin panel. Do '''NOT''' fill in these sections if you want to use your WordPress theme with PHPAskIt. Instead, fill in the absolute path to wp-blog-header.php (this file is in your WordPress folder).
 # After you have finished entering all your settings, click submit. Did you get a success message? Yes? Good! The script has been installed successfully. Log back into your FTP and delete the install.php, import and upgrade.php files (if you don't do this, you won't be able to use the script). Didn't get a success message? The most likely problem is that you haven't entered your database details correctly. Have another look at config.php, making absolutely sure that all the information is correct. If you aren't sure what your database details are, please ask your host.
 # That's it! Now you may start importing questions or customising the script.
 
-=== Instructions for use with wordpress driven sites ===
+=== Instructions for use with WordPress driven sites ===
 
-# PHPAskIt must be set up slightly differently if you are using a !WordPress-driven site. You are using a Wordpress-driven site if you want to use !WordPress's headers and footers or themes functions on your questions page, for example. *PLEASE NOTE: You CANNOT use a !WordPress "Page" to manage your questions, even if you have PHP-running plugins such as runPHP or PHPExec installed. PHPAskIt DOES _NOT_ WORK WITHIN WORDPRESS PAGES. Do not try to include the script files into WP pages using a PHP include or other such method. Likewise, do not copy the code from the script files and paste it into a !WordPress Page - THIS WILL NOT WORK. You must upload the script's pages separately and link them manually (i.e. you must link to index.php, you cannot rely on your !WordPress page navigation to include these files).*
-# In config.php, you should specify your database settings. *IMPORTANT:* The database settings you must give are those of your WORDPRESS DATABASE. If you don't specify these, you'll find the scripts will conflict. The table name should be different to your !WordPress ones, however. Make sure you name it something that you don't already have in that particular database, for example phpaskit1 if it is your first PHPAskIt database, phpaskit2 if it is your second installation, etc. You will not have to remember this name, but you should not have two tables named the same thing, whether it is in the same database or not. As explained in step 2, the table name is also the name of the login cookie and you will find logging in difficult if you have two installations with the same name.
+# PHPAskIt must be set up slightly differently if you are using a WordPress-driven site. You are using a WordPress-driven site if you want to use WordPress's headers and footers or themes functions on your questions page, for example. '''PLEASE NOTE: You CANNOT use a WordPress "Page" to manage your questions, even if you have PHP-running plugins such as runPHP or PHPExec installed. PHPAskIt DOES ''NOT'' WORK WITHIN WORDPRESS PAGES. Do not try to include the script files into WP pages using a PHP include or other such method. Likewise, do not copy the code from the script files and paste it into a WordPress Page - THIS WILL NOT WORK. You must upload the script's pages separately and link them manually (i.e. you must link to index.php, you cannot rely on your WordPress page navigation to include these files).'''
+# In config.php, you should specify your database settings. '''IMPORTANT:''' The database settings you must give are those of your WORDPRESS DATABASE. If you don't specify these, you'll find the scripts will conflict. The table name should be different to your WordPress ones, however. Make sure you name it something that you don't already have in that particular database, for example phpaskit1 if it is your first PHPAskIt database, phpaskit2 if it is your second installation, etc. You will not have to remember this name, but you should not have two tables named the same thing, whether it is in the same database or not. As explained in step 2, the table name is also the name of the login cookie and you will find logging in difficult if you have two installations with the same name.
 # You should then run through the rest of steps 3-6 above as normal.
 
 === Upgrading from previous versions of PHPAskIt ===
@@ -262,7 +261,7 @@ These should be defined in your CSS, e.g.
 
 Having problems? Spotted a bug? Something not working?
 
-You may contact me personally at amelie at amelie dot nu (replace words with symbols) but please be warned that I have limited time available to answer personal requests. I am active at the [http://girlswhogeek.com/forums/ GirlsWhoGeek Forums] and will be able to answer any queries there. This is a better option than contacting me personally since questions asked and answered on the forums will be available for future reference, which may help others having similar problems. Your query may also be answered more quickly by other members.
+You may contact me personally at http://amelierosalyn.com/about/#contact but please be warned that I have limited time available to answer personal requests. I am active at the [http://girlswhogeek.com/forums/ GirlsWhoGeek Forums] and will be able to answer any queries there. This is a better option than contacting me personally since questions asked and answered on the forums will be available for future reference, which may help others having similar problems. Your query may also be answered more quickly by other members.
 
 
 
@@ -282,17 +281,17 @@ PHPAskIt would not have been possible without the help of the following wonderfu
 * Jenny
 
 
-Additionally, Jenny is solely responsible for the AJAX integration. The code in ajax.js is hers and not mine.
+Additionally, Jenny (formerly of prism-perfect.net) is solely responsible for the AJAX integration. The code in ajax.js is hers and not mine.
 
 The spinner/loading graphic is provided by [http://www.ajaxload.info]. Visit to get your own loading graphics!
 
-I would also like to thank [http://codegrrl.com/ CodeGrrl] for hosting PHPAskIt for the past two years. It is time to part ways, however.
+I would also like to thank CodeGrrl for hosting PHPAskIt for the past two years. It is time to part ways, however.
 
 
 
 == Terms of use and disclaimer ==
 
-PHPAskIt is a linkware script. You may use, modify and customise the script however you like as long as the link on the bottom of each page to Not-Noticeably.net is maintained.
+PHPAskIt is a linkware script. You may use, modify and customise the script however you like as long as the link on the bottom of each page to amelierosalyn.com is maintained.
 
 You may not claim ownership of this script, however much you have modified it. You may not request money for anything to do with this script either. The script is to remain free at all times. This includes requesting money for customising and/or installing, modifying or distributing PHPAskIt to/for others, whether this is a modified version of the script or not. If I am not making any money from my script, then neither should you.
 
@@ -300,4 +299,4 @@ If you are in any doubt as to whether what you wish to do with the script compli
 
 Please be aware that I '''DO NOT''' accept any responsibility for anything that may happen to your site, server or computer as a result of you using this script. I do my best to fully test my scripts, but I cannot guarantee their safety and security. By using this script, you do so '''AT YOUR OWN RISK'''.
 
-'''PHPAskIt is Copyright © 2005-2011 Amelie F. All rights reserved.'''
+'''PHPAskIt is Copyright © 2005-2012 Amelie F. All rights reserved.'''
